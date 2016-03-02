@@ -3,6 +3,7 @@
 wat kan hij zoal?
 
 Zintuigen en inputs
+
 --> Bewegingssensor
 --> Licht sensor 
 --> Infraroodsensor
@@ -10,11 +11,13 @@ Zintuigen en inputs
 
 
 welke zintuigen heeft een Q Edison (afferent, inputs)
+
 --> Geluid
 --> Beweging
 
 
 hoe kan ik programmeren?
+
 --> Door te scannen
 --> Door koppelen aan je laptop en gebruik te maken van een programma _“Edsison Edware”._
 
